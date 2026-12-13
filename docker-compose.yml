@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    image: taskflow-knowledge-brain:local
+    command: ["python", "main.py"]
+    env_file: .env
+    environment:
+      API_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - kb-data:/app/data
+
+volumes:
+  kb-data:

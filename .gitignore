@@ -1,1 +1,28 @@
 CLAUDE.md
+
+# Specs (local only)
+specs/TASK.md
+specs/Plan (1).pdf
+
+# Environment
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Runtime data (seed data is tracked)
+data/*
+!data/seed/
+
+# Evaluation results (datasets are tracked)
+evals/reports/
+
+# Internal notes (local only)
+.claude/what_i_would_do_better.md
+.claude/step3_decided_changes.md
+claude_docs/
+
+# macOS
+.DS_Store

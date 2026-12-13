@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --bg-sidebar: #f2f2f7;
+  --bg-raised: #ffffff;
+  --label: #000000;
+  --label-2: rgba(60, 60, 67, 0.8);
+  --separator: rgba(60, 60, 67, 0.2);
+  --fill: rgba(120, 120, 128, 0.12);
+  --fill-hover: rgba(120, 120, 128, 0.08);
+  --segment-selected: #ffffff;
+
+  --accent: #007aff;
+  --accent-fill: #0071ec;
+  --accent-text: #0062ce;
+  --accent-tint: rgba(0, 122, 255, 0.1);
+  --red-fill: #d70015;
+  --red-text: #c00013;
+  --green: #34c759;
+  --green-fill: #1f7a37;
+  --orange: #ff9500;
+  --gray: #8e8e93;
+  --warning-bg: #fff4e0;
+
+  --ins-bg: #d9f5e0;
+  --ins-mark: #1f8a3b;
+  --del-bg: #ffe1df;
+  --del-mark: #c00013;
+
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --shadow-sheet: 0 12px 40px rgba(0, 0, 0, 0.2);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-title: 1.375rem;
+  --text-headline: 1.0625rem;
+  --text-body: 1.0625rem;
+  --text-control: 1rem;
+  --text-small: 0.875rem;
+  --text-tab: 0.6875rem;
+  --control-height: 44px;
+
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --duration: 0.3s;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --text-headline: 0.9375rem;
+    --text-body: 0.9375rem;
+    --text-control: 0.875rem;
+    --text-small: 0.8125rem;
+    --control-height: 32px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --bg-sidebar: #141416;
+    --bg-raised: #2c2c2e;
+    --label: #ffffff;
+    --label-2: rgba(235, 235, 245, 0.68);
+    --separator: rgba(235, 235, 245, 0.16);
+    --fill: rgba(120, 120, 128, 0.28);
+    --fill-hover: rgba(120, 120, 128, 0.18);
+    --segment-selected: #636366;
+
+    --accent: #0a84ff;
+    --accent-fill: #0974df;
+    --accent-text: #5cadff;
+    --accent-tint: rgba(10, 132, 255, 0.2);
+    --red-text: #ff8078;
+    --green: #30d158;
+    --orange: #ff9f0a;
+    --warning-bg: #3a2c12;
+
+    --ins-bg: #173d22;
+    --ins-mark: #5fd97f;
+    --del-bg: #4a1f1d;
+    --del-mark: #ff8078;
+
+    --glass-bg: rgba(28, 28, 30, 0.72);
+    --shadow-sheet: 0 12px 40px rgba(0, 0, 0, 0.6);
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --label-2: var(--label);
+    --separator: var(--gray);
+  }
+}

@@ -1,0 +1,47 @@
+models:
+  provider: openai
+  use_responses_api: true  # gpt-5.6-luna supports tools + reasoning only on /v1/responses
+  support_assistant: gpt-5.6-luna
+  kb_editor: gpt-5.6-luna
+  utility: gpt-5.6-luna
+  judge: gpt-5.6-terra
+  embedding: text-embedding-3-small
+
+retrieval:
+  chunk_size: 800
+  chunk_overlap: 100
+  k: 3  # chunks returned by EACH search: top k semantic + top k BM25
+
+agents:
+  recursion_limit: 1000
+  summarization_trigger_tokens: 80000
+  read_limit_chars: 5000  # body characters returned by one read_article call
+
+feedback:
+  summarize_threshold_tokens: 2000
+
+feed:
+  interval_hours: 12
+  startup_delay_seconds: 5
+  changelog_url: http://localhost:8000/mock/changelog
+
+api:
+  host: 127.0.0.1
+  port: 8000
+
+paths:
+  seed_articles: data/seed/taskflow-kb-articles.json
+  seed_changes: data/seed/taskflow-product-changes.csv
+  chroma_dir: data/chroma
+  sqlite: data/app.db
+  checkpoints: data/checkpoints.db
+
+evals:
+  k_values: [1, 2, 3, 5, 8]
+  meta_rounds: 3
+  max_concurrency: 5
+  test_articles: evals/shared/test_kb_articles.json
+  retrieval_dataset: evals/retrieval/dataset.jsonl
+  assistant_dataset: evals/support_assistant/evaluation/dataset.jsonl
+  meta_dataset: evals/support_assistant/meta_evaluation/dataset.csv
+  reports_dir: evals/reports

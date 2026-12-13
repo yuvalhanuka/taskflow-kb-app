@@ -1,0 +1,10 @@
+{"id": "ret-01", "question": "How many columns can a board have?", "relevant_articles": ["kb-005"]}
+{"id": "ret-02", "question": "How do I connect TaskFlow to Slack?", "relevant_articles": ["kb-028", "kb-029"]}
+{"id": "ret-03", "question": "How long can I restore a deleted board from the trash?", "relevant_articles": ["kb-002", "kb-010"]}
+{"id": "ret-04", "question": "Can guests edit items on a shareable board?", "relevant_articles": ["kb-007", "kb-008", "kb-009"]}
+{"id": "ret-05", "question": "How do I set dependencies between items, and which view shows them?", "relevant_articles": ["kb-005", "kb-015", "kb-018", "kb-019", "kb-020", "kb-030"]}
+{"id": "ret-06", "question": "How can I check whether an automation ran?", "relevant_articles": ["kb-013", "kb-026", "kb-027"]}
+{"id": "ret-07", "question": "How many automation actions per month does each plan include?", "relevant_articles": ["kb-023", "kb-024", "kb-025", "kb-028", "kb-030"]}
+{"id": "ret-08", "question": "What should I know about guests before I invite one to a board?", "relevant_articles": ["kb-003", "kb-007", "kb-008", "kb-009", "kb-022", "kb-027", "kb-030"]}
+{"id": "ret-09", "question": "Can I export a Gantt chart as a PDF?", "relevant_articles": ["kb-019"]}
+{"id": "ret-10", "question": "What happens to automations when I archive a board?", "relevant_articles": ["kb-010", "kb-027"]}
